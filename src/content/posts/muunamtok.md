@@ -29,9 +29,5 @@ tags: ["Arki"]
 2. Paista possu kypsäksi, pilko ohuiksi siivuiksi.
 3. Pilko sipulit ja paahda hieman pannulla.
 4. Sekoita kaikki ainekset.
-2. Paista härkäpapusuikaleisiin rapea pinta niukassa öljyssä.
-3. Karamellisoi sipuleita noin 10 minuuttia. Lisää paprika ja kypsennä kunnes pehmenevät.
-4. Lisää kasvisten joukkoon sinappi ja tomaattipyree, härkäpapusuikaleet ja kurkkukuutiot.
-5. Lisää kerma ja pippuri ja keitä hiljaisella lämmöllä kunnes kastike sakenee ja saa väriä.
 
-Nauti perunamuusin kanssa.
+Nauti riisin ja kaalin kanssa.
